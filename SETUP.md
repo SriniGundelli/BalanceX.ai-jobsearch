@@ -1,6 +1,6 @@
 # Setup Guide
 
-Step-by-step instructions for getting the AI Job Search framework running.
+Step-by-step instructions for getting the BalanceX AI Job Search framework running.
 
 ## 1. Prerequisites
 
@@ -43,8 +43,8 @@ The CV compiles with `lualatex` (pdflatex often fails on modern MiKTeX installs 
 ## 2. Fork and clone
 
 ```bash
-gh repo fork MadsLorentzen/ai-job-search --clone
-cd ai-job-search
+gh repo fork SriniGundelli/BalanceX.ai-jobsearch --clone
+cd BalanceX.ai-jobsearch
 ```
 
 Or manually: fork on GitHub, then clone your fork.

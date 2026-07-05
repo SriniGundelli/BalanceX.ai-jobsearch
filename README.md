@@ -2,15 +2,11 @@
   <img src="claude_animation.gif" alt="Claude Job Search Assistant" width="200">
 </p>
 
-# AI Job Search
+# BalanceX AI Job Search
 
 An AI-powered job application framework built on [Claude Code](https://claude.com/claude-code). Fork it, fill in your profile, and let Claude evaluate job postings, tailor your CV, write cover letters, and prepare you for interviews.
 
-<p align="center">
-  <a href="https://ko-fi.com/madslorentzen">
-    <img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" alt="Buy me a coffee at ko-fi.com" height="40">
-  </a>
-</p>
+> This project is a [BalanceX.ai](https://balancex.ai) fork of [Mads Lorentzen](https://github.com/MadsLorentzen)'s original [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) — see [Acknowledgements](#acknowledgements).
 
 ## What this is
 
@@ -46,8 +42,8 @@ The framework encodes career guidance best practices, including structured evalu
 ### 1. Fork and clone
 
 ```bash
-gh repo fork MadsLorentzen/ai-job-search --clone
-cd ai-job-search
+gh repo fork SriniGundelli/BalanceX.ai-jobsearch --clone
+cd BalanceX.ai-jobsearch
 ```
 
 ### 2. Install job search tools
@@ -107,7 +103,7 @@ This runs the full workflow: evaluate fit, draft CV + cover letter, review with 
 ## File structure
 
 ```
-ai-job-search/
+BalanceX.ai-jobsearch/
 ├── CLAUDE.md                          # Main candidate profile + workflow rules
 ├── .claude/
 │   ├── commands/
@@ -267,9 +263,10 @@ To get the most from this, invest time during `/setup` in describing not just yo
 
 ## Acknowledgements
 
+- [Mads Lorentzen](https://github.com/MadsLorentzen) for creating and open-sourcing the original [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) framework that this project is built on — if you find this useful, consider [supporting his work](https://ko-fi.com/madslorentzen)
 - [Mikkel Krogholm](https://github.com/mikkelkrogsholm) ([skills repo](https://github.com/mikkelkrogsholm/skills)) for the job search CLI skills
 - Built with [Claude Code](https://claude.com/claude-code) by [Anthropic](https://anthropic.com)
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE). This project is a derivative of [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search), also MIT licensed; the original copyright notice is preserved.
